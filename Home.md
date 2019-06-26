@@ -7,6 +7,7 @@ Wes has done an excellent job of, not only providing functionality, but also pre
 * We should avoid class derivations and object-oriented polymorphism, as much as possible. We should instead have template polymorphism.
 * We should use move instead of copy, as much as possible
 * Integrate using of async() and futures
+* Use internal multi-threading
 
 To achieve the above principals and considering the fact that C++ is a statically typed language; the interface will be somewhat more bloated than Pandas. It will be a bit cluttered with type specifications . 
 
